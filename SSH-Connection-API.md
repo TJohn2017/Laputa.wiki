@@ -1,5 +1,5 @@
 The SSHConnection class provides the core SSH functionality necessary to establish, authenticate, write to, resize a terminal for, and disconnect from SSH connections. One connection should be created and managed for each desired connection (i.e. one per terminal view, even if they are for the same host). The file is found at: 
-[SSHConnection.swift](https://github.com/StanfordCS194/Team6/blob/3a7b1a60c61ce27565968558bb7ab861b1ada5b2/Laputa/Laputa/Services/SSH/SSHConnection.swift)
+[SSHConnection.swift](https://github.com/TJohn2017/Laputa/blob/3a7b1a60c61ce27565968558bb7ab861b1ada5b2/Laputa/Laputa/Services/SSH/SSHConnection.swift)
 
 ## connect
 ### Behavior
