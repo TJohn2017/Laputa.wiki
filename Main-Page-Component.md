@@ -1,4 +1,4 @@
-The main page, detailed in [`MainPageView.swift`](https://github.com/StanfordCS194/Team6/blob/main/Laputa/Laputa/View/MainPage/MainPageView.swift) is where the user can view all of their hosts and canvases, from which they can start new sessions. They can also add and edit hosts and canvases from this page.
+The main page, detailed in [`MainPageView.swift`](https://github.com/TJohn2017/Laputa/blob/main/Laputa/Laputa/View/MainPage/MainPageView.swift) is where the user can view all of their hosts and canvases, from which they can start new sessions. They can also add and edit hosts and canvases from this page.
 
 When hosts and canvases are created or edited, they get saved to CoreData. Canvases saved to a new `Canvas` entity, and hosts gets saved to a new `Host` entity. Details on the attributes contained in these entities are below.
 
@@ -17,7 +17,7 @@ When hosts and canvases are created or edited, they get saved to CoreData. Canva
 | authenticationTypeRawValue | String | authentictation type; could be `password` or `publicPrivateKey` |
 
 ## `Canvas` entity
-See the [`Canvas`](https://github.com/StanfordCS194/Team6/wiki/Canvas-&-Code-Card-Components#canvas) section of the Canvas & Code Card Components page.
+See the [`Canvas`](https://github.com/TJohn2017/Laputa/wiki/Canvas-&-Code-Card-Components#canvas) section of the Canvas & Code Card Components page.
 
 
 
