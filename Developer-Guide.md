@@ -1,7 +1,7 @@
 # Here to help us develop?
 If you're hoping to help develop Laputa, this is a great place to get started! This page contains a list of our most essential technologies and how to get familiar with them if you are not already.
 
-Take a look at our [component overviews](https://github.com/StanfordCS194/Team6/wiki/Components-Overview) if you want to learn more about how each part of our app works.
+Take a look at our [component overviews](https://github.com/TJohn2017/Laputa/wiki/Components-Overview) if you want to learn more about how each part of our app works.
 
 # Tools & Technologies
 Laputa is built entirely in SwiftUI and UIKit, with two external third-party dependencies. Learn more about each of these below.
