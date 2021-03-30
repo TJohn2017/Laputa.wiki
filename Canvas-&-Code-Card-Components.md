@@ -1,7 +1,7 @@
 # Overall architecture
 All of the Canvas interaction is held in the `CanvasView`. 
 
-The [`CanvasView`](https://github.com/StanfordCS194/Team6/blob/main/Laputa/Laputa/View/Canvas/CanvasView.swift) contains a [`CodeCardView`](https://github.com/StanfordCS194/Team6/blob/main/Laputa/Laputa/View/Canvas/CodeCardView.swift) for each code card, and a [`PencilKitDrawingView`](https://github.com/StanfordCS194/Team6/blob/main/Laputa/Laputa/View/Canvas/Drawing/PencilKitDrawingView.swift) for pencil interactions.
+The [`CanvasView`](https://github.com/TJohn2017/Laputa/blob/main/Laputa/Laputa/View/Canvas/CanvasView.swift) contains a [`CodeCardView`](https://github.com/TJohn2017/Laputa/blob/main/Laputa/Laputa/View/Canvas/CodeCardView.swift) for each code card, and a [`PencilKitDrawingView`](https://github.com/TJohn2017/Laputa/blob/main/Laputa/Laputa/View/Canvas/Drawing/PencilKitDrawingView.swift) for pencil interactions.
 
 To allow the view to adapt to iPad orientation changes, you should pass in height and width to `CanvasView` from a geometry reader.
 
@@ -30,7 +30,7 @@ In both modes, the user can navigate around the canvas by panning and zooming. T
 * drag the resize icon to resize the card
 * long press to bring up the option to delete the card
 
-SwiftUI gestures and `gestureStates` are used for touch interactions. Whenever a gesture is completed, its respective value (magnification, x or y location, offset size) is saved in CoreData in the attributes described in the ["Saving canvas and code card data"](https://github.com/StanfordCS194/Team6/wiki/Canvas-&-Code-Card-Components#saving-canvas-and-code-card-data) section.
+SwiftUI gestures and `gestureStates` are used for touch interactions. Whenever a gesture is completed, its respective value (magnification, x or y location, offset size) is saved in CoreData in the attributes described in the ["Saving canvas and code card data"](https://github.com/TJohn2017/Laputa/wiki/Canvas-&-Code-Card-Components#saving-canvas-and-code-card-data) section.
 
 Notably for code cards, the embedded terminal won't resize until the gesture is completed. This is due to limitations of passing GestureState as a binding to embedded UIKit components.
 
