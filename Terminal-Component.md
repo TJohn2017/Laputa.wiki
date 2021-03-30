@@ -5,12 +5,12 @@ The bulk of the terminal emulator was already implemented by the [SwiftTerm](htt
 
 The high-level object that is considered the "Terminal Component" is the SwiftUITerminal View. This is the view that is utilized by Session Page and manages all of the other terminal components within it.
 
-## [SSHTerminalView](https://github.com/StanfordCS194/Team6/wiki/SSH-Terminal-View)
+## [SSHTerminalView](https://github.com/TJohn2017/Laputa/wiki/SSH-Terminal-View)
 The SSHTerminalView class is a UIKit UIView that owns and manages a single SSH connection while displaying its terminal output using the terminal emulation of SwiftTerm. To establish its connection the SSHTerminalView creates and stores as a member variable a SSHConnection object. Then, in order to receive data from this connection object the class implements the NMSSHChannelDelegate protocol, which exposes didReadData and didReadErrorFunctions. These functions supply the data that is ingested by the terminal emulator. This class also implements the TerminalViewDelegate protocol which exposes functions for managing UI attributes of the terminal such as the title, size, and current directory as well as providing the send function which is used to flush bytes over the SSH connection as they are typed by the user.
 
 
 
-## [SSHTerminalViewController](https://github.com/StanfordCS194/Team6/wiki/SSH-Terminal-View-Controller)
+## [SSHTerminalViewController](https://github.com/TJohn2017/Laputa/wiki/SSH-Terminal-View-Controller)
 The SSHTerminalViewController class extends the functionality of the SSHTerminalView and controls it's UI attributes (it constructs the frame which determines size and location). Specifically, it creates the buttons present on the terminal (output catching, keyboard toggle), handles resizing, handles keyboard presentation, implements the gestures which control output catching (for code cards) and scrolling, and displays a custom error view on connection failures. We will further discuss the details of gesture implementation below in order to explain how we went about creating our most interesting extensions: output catching/code card creation and scrolling.
 
 ### Touch gesture interaction
@@ -24,7 +24,7 @@ SwiftTerm provides api call to scroll the terminal up (terminalView.scrollUp(lin
 #### Keyboard
 Keyboard appears through the tap of a button. Allows user to bring up the keyboard in order to type into the terminal when necessary.
 
-## [SwiftUITerminal](https://github.com/StanfordCS194/Team6/wiki/SwiftUITerminal)
+## [SwiftUITerminal](https://github.com/TJohn2017/Laputa/wiki/SwiftUITerminal)
 UIViewControllerRepresentable that wraps our TerminalViewController. This is the object used in SwiftUI views i.e. in the Session Page component. Passes down important information to the SSHTerminalViewController such as the desired height of the terminal view. Also responsible for managing static copies of any view controllers that correspond to active connections in the current session in order to support multiple terminal functionality (see above).
 
 ### Features
