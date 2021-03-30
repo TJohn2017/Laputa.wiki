@@ -1,18 +1,18 @@
 The app has five main sections:
 
-### [Main Page](https://github.com/StanfordCS194/Team6/wiki/Main-Page-Component)
+### [Main Page](https://github.com/TJohn2017/Laputa/wiki/Main-Page-Component)
 The Main Page allows the user to add, edit, and select Hosts and Canvases.
 
-### [Session Page](https://github.com/StanfordCS194/Team6/wiki/Session-Page-Component)
+### [Session Page](https://github.com/TJohn2017/Laputa/wiki/Session-Page-Component)
 The Session Page is where a user can interact with a canvases or terminals alone, or a canvas and a terminal in split view.
 
-### [Terminal](https://github.com/StanfordCS194/Team6/wiki/Terminal-Component)
+### [Terminal](https://github.com/TJohn2017/Laputa/wiki/Terminal-Component)
 The Terminal component spins up a terminal session with a provided SSH connection.
 
-### [SSH Connection](https://github.com/StanfordCS194/Team6/wiki/SSH-Connection-API)
+### [SSH Connection](https://github.com/TJohn2017/Laputa/wiki/SSH-Connection-API)
 The SSHConnection class maintains the ssh connection for each terminal and provides it connection, authorization, reading, and writing functionality.
 
-### [Canvases and Code Cards](https://github.com/StanfordCS194/Team6/wiki/Canvas-&-Code-Card-Components)
+### [Canvases and Code Cards](https://github.com/TJohn2017/Laputa/wiki/Canvas-&-Code-Card-Components)
 Canvases contain draggable code cards and annotations through the Apple pencil.
 
 
